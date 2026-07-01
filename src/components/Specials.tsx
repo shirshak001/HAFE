@@ -15,24 +15,24 @@ interface SpecialItem {
 const specials: SpecialItem[] = [
   {
     id: 's1',
-    name: 'Morning Sun Shakshuka',
-    description: 'Three organic eggs simmered in a rich tomato-harissa sauce, topped with feta and fresh cilantro.',
-    price: 18.0,
-    image: 'https://images.unsplash.com/photo-1590412200988-a436bb705300?w=600&q=80&fit=crop',
+    name: 'Hungry Special Mixed Sizzler',
+    description: 'Our premium signature hot sizzling platter with seasoned rice, chicken steak, french fries, and grilled vegetables in savory sauce.',
+    price: 159.0,
+    image: 'https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80&fit=crop',
   },
   {
     id: 's2',
-    name: 'Kyoto-Style Cold Brew',
-    description: 'Slow-dripped for 24 hours, yielding an exceptionally smooth and complex floral finish.',
-    price: 8.5,
-    image: 'https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600&q=80&fit=crop',
+    name: 'Pan-Fried Gravy Momos',
+    description: 'Crispy pan-fried chicken momos tossed in a delicious spicy garlic gravy, a student-favorite dish.',
+    price: 79.0,
+    image: 'https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=600&q=80&fit=crop',
   },
   {
     id: 's3',
-    name: 'Maple Butter Flapjacks',
-    description: 'Cloud-like buttermilk pancakes topped with organic grade A maple butter and wild berries.',
-    price: 15.0,
-    image: 'https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=600&q=80&fit=crop',
+    name: 'Chicken Kosha & Indian Pulao Combo',
+    description: 'Fragrant sweet basmati rice pulao served with two pieces of rich, slow-cooked spicy chicken kosha.',
+    price: 129.0,
+    image: 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?w=600&q=80&fit=crop',
   },
 ];
 
@@ -87,7 +87,7 @@ export default function Specials() {
 
                 <div className="border-t border-border/30 pt-4 mt-6 flex items-center justify-between">
                   <span className="font-heading text-base font-bold text-secondary">
-                    Order for ${item.price.toFixed(2)}
+                    Order for ₹{item.price.toFixed(0)}
                   </span>
                   <span className="w-8 h-8 rounded-full bg-background border border-border flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-cream group-hover:border-primary transition-all duration-300">
                     <svg

@@ -4,7 +4,7 @@ export interface MenuItem {
   description: string;
   price: number;
   calories: number;
-  category: 'coffee' | 'breakfast' | 'lunch' | 'dessert';
+  category: 'coffee' | 'breakfast' | 'lunch' | 'dessert' | 'snacks' | 'momos' | 'burgers' | 'sizzlers' | 'rice' | 'beverages';
   image: string;
   badges: string[];
 }

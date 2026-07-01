@@ -13,6 +13,7 @@ import Booking from '@/components/Booking';
 import Gallery from '@/components/Gallery';
 import Rewards from '@/components/Rewards';
 import Testimonials from '@/components/Testimonials';
+import LocationMap from '@/components/LocationMap';
 import Footer from '@/components/Footer';
 
 export default function Home() {
@@ -35,6 +36,7 @@ export default function Home() {
           <Gallery />
           <Rewards />
           <Testimonials />
+          <LocationMap />
         </main>
         
         <Footer />

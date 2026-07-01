@@ -106,15 +106,15 @@ export default function Footer() {
               <ul className="space-y-3.5 text-xs font-body text-cream/60">
                 <li className="flex gap-2.5 items-start">
                   <MapPin size={14} className="text-accent shrink-0 mt-0.5" />
-                  <span>123 Artisan Lane, Brooklyn, NY 11201</span>
+                  <span>109, E Station Rd, Bhattacharya Pada, Chandra Pally, New Barrackpore, Kolkata, West Bengal 700131</span>
                 </li>
                 <li className="flex gap-2.5 items-center">
                   <Phone size={14} className="text-accent shrink-0" />
-                  <span>(123) 456-7890</span>
+                  <span><a href="tel:+919434685333" className="hover:text-cream transition-colors duration-300">+91 9434685333</a></span>
                 </li>
                 <li className="flex gap-2.5 items-center">
                   <Mail size={14} className="text-accent shrink-0" />
-                  <span>hello@hungrykeya.com</span>
+                  <span><a href="mailto:contact@hungrykeya.com" className="hover:text-cream transition-colors duration-300">contact@hungrykeya.com</a></span>
                 </li>
               </ul>
             </div>
@@ -128,15 +128,8 @@ export default function Footer() {
                 <li className="flex gap-2.5 items-start">
                   <Clock size={14} className="text-accent shrink-0 mt-0.5" />
                   <div>
-                    <span className="font-semibold block text-cream/80">Mon - Fri</span>
-                    <span>7:00 AM - 10:00 PM</span>
-                  </div>
-                </li>
-                <li className="flex gap-2.5 items-start">
-                  <Clock size={14} className="text-accent shrink-0 mt-0.5" />
-                  <div>
-                    <span className="font-semibold block text-cream/80">Sat - Sun</span>
-                    <span>8:00 AM - 11:00 PM</span>
+                    <span className="font-semibold block text-cream/80">Every Day</span>
+                    <span>4:00 PM - 11:00 PM</span>
                   </div>
                 </li>
               </ul>

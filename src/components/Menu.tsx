@@ -7,14 +7,16 @@ import { menuItems } from '@/lib/data';
 import { cardHover, staggerContainer } from '@/animations/variants';
 
 export default function Menu() {
-  const [filter, setFilter] = useState<'all' | 'coffee' | 'breakfast' | 'lunch' | 'dessert'>('all');
+  const [filter, setFilter] = useState<'all' | 'snacks' | 'momos' | 'burgers' | 'sizzlers' | 'rice' | 'beverages'>('all');
 
   const categories: { label: string; value: typeof filter }[] = [
     { label: 'All', value: 'all' },
-    { label: 'Coffee', value: 'coffee' },
-    { label: 'Breakfast', value: 'breakfast' },
-    { label: 'Lunch', value: 'lunch' },
-    { label: 'Desserts', value: 'dessert' },
+    { label: 'Snacks', value: 'snacks' },
+    { label: 'Momos', value: 'momos' },
+    { label: 'Burgers', value: 'burgers' },
+    { label: 'Sizzlers', value: 'sizzlers' },
+    { label: 'Rice & Combos', value: 'rice' },
+    { label: 'Beverages', value: 'beverages' },
   ];
 
   const filteredItems = menuItems.filter(
@@ -119,7 +121,7 @@ export default function Menu() {
                         {item.name}
                       </h3>
                       <span className="font-heading text-base font-bold text-secondary ml-2 shrink-0">
-                        ${item.price.toFixed(2)}
+                        ₹{item.price.toFixed(0)}
                       </span>
                     </div>
                     <p className="text-text/70 text-xs font-body leading-relaxed mb-4 line-clamp-3">
@@ -143,7 +145,7 @@ export default function Menu() {
                       </svg>
                       {item.calories} kcal
                     </span>
-                    <button className="text-[10px] font-label text-cream uppercase tracking-widest font-bold bg-primary hover:bg-secondary px-3 py-1.5 rounded-full transition-all duration-300 opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 shadow-sm cursor-pointer">
+                    <button className="text-[10px] font-label text-cream uppercase tracking-widest font-bold bg-primary hover:bg-secondary px-3 py-1.5 rounded-full transition-all duration-300 opacity-100 translate-y-0 md:opacity-0 md:translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 shadow-sm cursor-pointer">
                       Order Now
                     </button>
                   </div>
